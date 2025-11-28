@@ -1,0 +1,11 @@
+{
+  "name": "analytics-api",
+  "version": "1.0.0",
+  "description": "API Endpoint for Analytics Tool",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Alexander R. Torrijos <artorrijos@gmail.com> (https://stormwild.github.io/)",
+  "license": "MIT"
+}
